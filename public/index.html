@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Système Expert d'Enquête Policière</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-search"></i> Système Expert d'Enquête</h1>
+            <p>Utilisez la puissance de la logique Prolog pour résoudre des affaires criminelles</p>
+        </header>
+
+        <main class="main-content">
+            <div class="control-panel">
+                <div class="input-group">
+                    <label for="suspect-select"><i class="fas fa-user"></i> Suspect :</label>
+                    <select id="suspect-select">
+                        <option value="">Chargement...</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="crime-select"><i class="fas fa-gavel"></i> Crime :</label>
+                    <select id="crime-select">
+                        <option value="">Chargement...</option>
+                    </select>
+                </div>
+
+                <button id="investigate-btn" class="btn-primary">
+                    <i class="fas fa-search"></i> Lancer l'Enquête
+                </button>
+            </div>
+
+            <div id="result-panel" class="result-panel hidden">
+                <h2><i class="fas fa-scroll"></i> Verdict</h2>
+                <div id="verdict" class="verdict"></div>
+                
+                <div id="details-panel" class="details-panel">
+                    <h3><i class="fas fa-info-circle"></i> Détails du Suspect</h3>
+                    <div id="suspect-details"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Projet IA M1 IG - Système Expert en Prolog</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
